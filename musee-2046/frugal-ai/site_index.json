@@ -1,0 +1,1271 @@
+{
+ "version": 2,
+ "sections": [
+  {
+   "id": "crispr",
+   "title": {
+    "fr": "Ciseaux génétiques CRISPR-Cas9 & thérapie Casgevy",
+    "ar": "المقص الجيني CRISPR-Cas9 وعلاج Casgevy",
+    "en": "CRISPR-Cas9 gene scissors and the Casgevy therapy",
+    "has": "مقص الجينات CRISPR ودوا Casgevy"
+   },
+   "content": {
+    "fr": "Outil de précision d'édition génétique ayant abouti au premier traitement génique approuvé contre la drépanocytose. En 2012, Emmanuelle Charpentier et Jennifer Doudna montrent qu'un mécanisme immunitaire de bactérie peut couper l'ADN à l'endroit choisi. Onze ans plus tard, un premier traitement fondé sur cette technique est autorisé contre la drépanocytose. Article fondateur publié dans la revue Science en juin 2012. Prix Nobel de chimie 2020 : pour la première fois, deux femmes seules se partagent ce prix. Fin 2023, le traitement Casgevy est autorisé au Royaume-Uni, puis aux États-Unis, contre la drépanocytose. À garder en tête : Ce traitement coûte plus de deux millions de dollars par patient. Il reste inaccessible dans les pays où la drépanocytose est la plus répandue.",
+    "ar": "بدأت القصة بلقاء بين عالمة الأحياء الدقيقة الفرنسية إيمانويل شاربانتييه والأمريكية جينيفر دودنا، فتحوّل استكشاف آلية دفاع بكتيرية عام 2012 إلى أدق أداة لتحرير الحمض النووي ثم إلى أول علاج معتمد لفقر الدم المنجلي. للانتباه: يكلف هذا العلاج أكثر من مليوني دولار للمريض، ولا يزال بعيد المنال في أكثر البلدان إصابة بالمرض.",
+    "en": "In 2012 Emmanuelle Charpentier and Jennifer Doudna showed that a bacterial immune mechanism can cut DNA at a chosen place. They received the 2020 Nobel Prize in Chemistry. In late 2023 Casgevy, a treatment based on it, was approved against sickle cell disease. Keep in mind: The treatment costs more than two million dollars per patient and stays out of reach where sickle cell disease is most common.",
+    "has": "CRISPR مقص للجينات يگد يگص ADN فالبلد اللي تختار. عدلوه إيمانويل شاربانتييه وجينيفر دودنا فـ 2012، وخذو جايزة نوبل فـ 2020. وفآخر 2023 تقبل دوا Casgevy لمرض فقر الدم المنجلي. خلي فبالك: هاذ الدوا غالي ياسر، أكثر من مليونين دولار للمريض."
+   },
+   "keywords": [
+    "crispr",
+    "cas9",
+    "casgevy",
+    "adn",
+    "dna",
+    "gene",
+    "gène",
+    "génétique",
+    "genetic",
+    "ciseaux",
+    "scissors",
+    "drépanocytose",
+    "sickle",
+    "charpentier",
+    "doudna",
+    "جين",
+    "جينات",
+    "مقص",
+    "الحمض",
+    "النووي",
+    "وراثه",
+    "منجلي"
+   ],
+   "route": "#fa/crispr",
+   "origin": "INV. 01 · app.js",
+   "fiction": false,
+   "links": [
+    {
+     "label": "A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity (2012)",
+     "publisher": "Science, notice PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22745249/"
+    },
+    {
+     "label": "The Nobel Prize in Chemistry 2020",
+     "publisher": "NobelPrize.org",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2020/summary/"
+    },
+    {
+     "label": "History made as two female scientists take Nobel Prize in Chemistry",
+     "publisher": "Times Higher Education",
+     "url": "https://www.timeshighereducation.com/news/history-made-two-female-scientists-take-nobel-prize-chemistry"
+    },
+    {
+     "label": "MHRA authorises world-first gene therapy for sickle-cell disease",
+     "publisher": "Gouvernement britannique (MHRA)",
+     "url": "https://www.gov.uk/government/news/mhra-authorises-world-first-gene-therapy-that-aims-to-cure-sickle-cell-disease-and-transfusion-dependent-thalassemia"
+    },
+    {
+     "label": "FDA approves first gene therapies to treat patients with sickle cell disease",
+     "publisher": "U.S. Food and Drug Administration",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+    },
+    {
+     "label": "Prix annoncé de Casgevy à son autorisation",
+     "publisher": "BioPharma Dive",
+     "url": "https://www.biopharmadive.com/news/crispr-sickle-cell-price-millions-gene-therapy-vertex-bluebird/702066/"
+    }
+   ],
+   "caution": {
+    "fr": "La remarque sur l’accès au traitement dans les pays les plus touchés est un commentaire sans source dédiée.",
+    "ar": "ملاحظة صعوبة الوصول إلى العلاج تعليق دون مصدر خاص.",
+    "en": "The remark about access in the most affected countries has no dedicated source.",
+    "has": "كلام صعوبة الدوا ما عندو مصدر خاص."
+   },
+   "action": {
+    "type": "fiche",
+    "target": "crispr"
+   }
+  },
+  {
+   "id": "off",
+   "title": {
+    "fr": "Open Food Facts",
+    "ar": "أوبن فود فاكتس: الشفافية الغذائية",
+    "en": "Open Food Facts",
+    "has": "Open Food Facts: اعرف شنه تاكل"
+   },
+   "content": {
+    "fr": "Base de données citoyenne, mondiale et indépendante pour la transparence alimentaire rassemblant plus de 4 millions de produits. Lancée en France en 2012, Open Food Facts est une base de données libre et collaborative sur les produits alimentaires. N'importe qui peut scanner un code-barres, ajouter des photos et compléter la liste des ingrédients. Plusieurs millions de produits référencés dans le monde. Données publiées sous licence ouverte et réutilisées par de nombreuses applications. Portée par une association à but non lucratif, indépendante de l'industrie agroalimentaire. À garder en tête : Une base collaborative contient des erreurs, et chacun peut aussi corriger celles des autres.",
+    "ar": "أطلق المبرمج الفرنسي ستيفان غيغانديه (مع بيير سلاميش) عام 2012 مبادرة تطوعية مفتوحة تحوّل مسح الرموز الشريطية إلى قاعدة معرفة عامة مستقلة تماماً عن شركات الصناعة الغذائية. للانتباه: قاعدة تشاركية تحتوي على أخطاء، ويمكن لكل شخص تصحيحها.",
+    "en": "Launched in France in 2012, Open Food Facts is a free, collaborative database of food products. Anyone can scan a barcode, add photos and complete the ingredient list. It is run by a non-profit independent of the food industry. Keep in mind: A collaborative database contains errors, and anyone can fix them.",
+    "has": "Open Food Facts قاعدة معلومات على الماكلة، بدات ففرنسا فـ 2012. أي حد يگد يصور الكود بار ويزيد التصاور والمكونات. هي مفتوحة ومستقلة عن شركات الماكلة. خلي فبالك: فيها أخطاء بعض الأحيان، وأي حد يگد يصلحها."
+   },
+   "keywords": [
+    "open food facts",
+    "aliment",
+    "alimentaire",
+    "nourriture",
+    "food",
+    "barcode",
+    "code-barres",
+    "ingrédients",
+    "nutrition",
+    "manger",
+    "ماكله",
+    "غذاء",
+    "الاغذيه",
+    "اكل",
+    "مكونات"
+   ],
+   "route": "#fa/off",
+   "origin": "INV. 02 · app.js",
+   "fiction": false,
+   "links": [
+    {
+     "label": "Découvrir Open Food Facts (nombre de produits)",
+     "publisher": "Open Food Facts",
+     "url": "https://world.openfoodfacts.org/discover"
+    },
+    {
+     "label": "Licence ODbL",
+     "publisher": "Wiki Open Food Facts",
+     "url": "https://wiki.openfoodfacts.org/ODBL_License"
+    },
+    {
+     "label": "Open Food Facts (date de lancement)",
+     "publisher": "Wikipédia (source secondaire)",
+     "url": "https://en.wikipedia.org/wiki/Open_Food_Facts"
+    }
+   ],
+   "caution": {
+    "fr": "La date de lancement repose sur une source secondaire.",
+    "ar": "تاريخ الإطلاق يعتمد على مصدر ثانوي.",
+    "en": "The launch date relies on a secondary source.",
+    "has": "تاريخ البداية من مصدر ثانوي."
+   },
+   "action": {
+    "type": "fiche",
+    "target": "off"
+   }
+  },
+  {
+   "id": "petase",
+   "title": {
+    "fr": "Enzyme PETase & Biorecyclage Carbios",
+    "ar": "إنزيم PETase والتدوير الحيوي للبلاستيك",
+    "en": "PETase enzyme and Carbios bio-recycling",
+    "has": "إنزيم PETase: تدوير البلاستيك"
+   },
+   "content": {
+    "fr": "Décomposition et biorecyclage enzymatique du plastique en monomères purs, nés d'une découverte scientifique fortuite. En 2016, des chercheurs japonais décrivent Ideonella sakaiensis, une bactérie trouvée près d'un site de recyclage de Sakai, capable de digérer le plastique PET. En 2018, en étudiant la structure de son enzyme, une équipe britannique et américaine la rend par accident plus efficace. Découverte publiée dans Science en mars 2016. La mutation de 2018 améliore l'enzyme de façon modeste, ce qui montre qu'elle peut encore progresser. En France, l'entreprise Carbios développe avec l'INSA Toulouse un recyclage enzymatique du PET à grande échelle. À garder en tête : Le recyclage par enzymes ne règle pas la surproduction de plastique : réduire à la source reste la priorité.",
+    "ar": "في 2018، أثناء فحص إنزيم بكتيريا تتغذى على البلاستيك بالأشعة السينية، نتجت بالمصادفة طفرة أسرع في هضم PET. وبالتوازي طوّرت شركة Carbios الفرنسية ومعهد تولوز إنزيماً مقاوماً للحرارة يعيد البلاستيك إلى وحداته الأولية. للانتباه: التدوير بالإنزيمات لا يحل مشكلة الإفراط في إنتاج البلاستيك: التقليل من المصدر يبقى الأولوية.",
+    "en": "In 2016 Japanese researchers described Ideonella sakaiensis, a bacterium able to digest PET plastic. In 2018 a British and American team made its enzyme more efficient by accident. In France, Carbios is developing enzymatic PET recycling at large scale. Keep in mind: Enzyme recycling does not solve plastic overproduction: reducing at the source remains the priority.",
+    "has": "فـ 2016 لگاو فاليابان بكتيريا تاكل بلاستيك PET. وفـ 2018 فريق بريطاني وأمريكي زاد قوة الإنزيم بالصدفة. وففرنسا شركة Carbios تخدم على تدوير البلاستيك بالإنزيمات. خلي فبالك: التدوير وحدو ما يكفي: الأهم هو ننقصو البلاستيك من الأصل."
+   },
+   "keywords": [
+    "petase",
+    "carbios",
+    "plastique",
+    "plastic",
+    "pet",
+    "bouteille",
+    "bottle",
+    "enzyme",
+    "bactérie",
+    "bacteria",
+    "recyclage",
+    "recycling",
+    "بلاستيك",
+    "البلاستيك",
+    "تدوير",
+    "انزيم",
+    "بكتيريا",
+    "قارورات"
+   ],
+   "route": "#fa/petase",
+   "origin": "INV. 03 · app.js",
+   "fiction": false,
+   "links": [
+    {
+     "label": "A bacterium that degrades and assimilates poly(ethylene terephthalate) (2016)",
+     "publisher": "Science, notice PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26965627/"
+    },
+    {
+     "label": "Characterization and engineering of a plastic-degrading aromatic polyesterase (2018)",
+     "publisher": "PNAS, archive PubMed Central",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5948967"
+    },
+    {
+     "label": "Engineering a plastic-eating enzyme",
+     "publisher": "University of Portsmouth, via EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/795864"
+    },
+    {
+     "label": "An engineered PET depolymerase to break down and recycle plastic bottles (2020)",
+     "publisher": "Nature (INSA Toulouse, Carbios), notice PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32269349/"
+    }
+   ],
+   "caution": null,
+   "action": {
+    "type": "fiche",
+    "target": "petase"
+   }
+  },
+  {
+   "id": "jwst",
+   "title": {
+    "fr": "Télescope Spatial James Webb — JWST",
+    "ar": "تلسكوب جيمس ويب الفضائي",
+    "en": "James Webb Space Telescope (JWST)",
+    "has": "تلسكوب جيمس ويب"
+   },
+   "content": {
+    "fr": "Observatoire infrarouge doté de 18 miroirs hexagonaux dorés scrutant l'aube de l'Univers et les premières galaxies. Lancé de Kourou par une Ariane 5 le 25 décembre 2021, le télescope James Webb, fruit d'une coopération entre la NASA, l'ESA et l'agence spatiale canadienne, observe l'univers en infrarouge et remonte jusqu'aux premières galaxies. Miroir principal de 6,5 mètres, formé de 18 segments hexagonaux recouverts d’or. Pare-soleil à cinq couches, grand comme un court de tennis. Placé au point de Lagrange L2, à environ 1,5 million de kilomètres de la Terre. À garder en tête : La précision du tir d'Ariane 5 a économisé assez de carburant pour viser une mission nettement plus longue que dix ans.",
+    "ar": "ثمرة تعاون NASA وESA وCSA انطلقت على صاروخ Ariane 5 من غويانا الفرنسية في 25 ديسمبر 2021، ليفتح مرآته الذهبية السداسية في أعماق الفضاء ويلتقط ضوء المجرات الأولى. للانتباه: دقة إطلاق Ariane 5 وفرت وقودا يكفي لمهمة أطول بكثير من عشر سنوات.",
+    "en": "Launched on an Ariane 5 on 25 December 2021, the James Webb telescope is a NASA, ESA and Canadian Space Agency partnership. It observes in infrared, with a 6.5 m mirror of 18 gold-coated segments, about 1.5 million km from Earth. Keep in mind: The precision of the Ariane 5 launch saved enough fuel to aim for a mission well beyond ten years.",
+    "has": "جيمس ويب تلسكوب فالفضاء طلع فـ 25 دجمبر 2021. يشوف بالأشعة تحت الحمراء حتى لأول المجرات. مرايتو 6.5 متر وفيها 18 قطعة مطلية بالذهب، وهو بعيد من الأرض بشي 1.5 مليون كيلومتر. خلي فبالك: الإطلاق كان مضبوط ووفر المازوت، وهاذ يطول عمر المهمة."
+   },
+   "keywords": [
+    "jwst",
+    "james webb",
+    "webb",
+    "télescope",
+    "telescope",
+    "espace",
+    "space",
+    "galaxies",
+    "étoiles",
+    "infrarouge",
+    "infrared",
+    "miroir",
+    "mirror",
+    "nasa",
+    "تلسكوب",
+    "الفضاء",
+    "مجرات",
+    "نجوم",
+    "ويب"
+   ],
+   "route": "#fa/jwst",
+   "origin": "INV. 04 · app.js",
+   "fiction": false,
+   "links": [
+    {
+     "label": "Webb deployment",
+     "publisher": "NASA Science",
+     "url": "https://science.nasa.gov/mission/webb/deployment"
+    },
+    {
+     "label": "Webb has arrived at L2",
+     "publisher": "Agence spatiale européenne",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Webb/Webb_has_arrived_at_L2"
+    },
+    {
+     "label": "Webb’s excess fuel likely to extend its lifetime expectations",
+     "publisher": "NASA",
+     "url": "https://science.nasa.gov/blogs/webb/2021/12/29/nasa-says-webbs-excess-fuel-likely-to-extend-its-lifetime-expectations"
+    },
+    {
+     "label": "Webb fact sheet",
+     "publisher": "ESA/Webb",
+     "url": "https://esawebb.org/about/general/fact-sheet/"
+    }
+   ],
+   "caution": null,
+   "action": {
+    "type": "fiche",
+    "target": "jwst"
+   }
+  },
+  {
+   "id": "artha",
+   "title": {
+    "fr": "Artha France — Grand Prix Lépine",
+    "ar": "أرثا فرانس: الرؤية باللمس",
+    "en": "Artha France: seeing through touch",
+    "has": "Artha France: الشوف باللمس"
+   },
+   "content": {
+    "fr": "Innovation lauréate du Grand Prix du Concours Lépine traduisant l'image d'une caméra de lunettes en impulsions tactiles pour l'autonomie des personnes aveugles. Artha France a conçu, pour les personnes aveugles et malvoyantes, une petite caméra fixée sur des lunettes qui transmet l'environnement sous forme de picotements sur une ceinture. Avec l'entraînement, le cerveau apprend à lire ces sensations comme une image. Projet distingué au Concours Lépine 2024. Le Concours Lépine, créé en 1901 par le préfet Louis Lépine, récompense chaque année des inventrices et inventeurs indépendants. Le dispositif repose sur la plasticité cérébrale, la capacité du cerveau à réorganiser ses circuits. À garder en tête : Un dispositif tactile complète la canne blanche et le chien guide, il ne les remplace pas.",
+    "ar": "طوّر المهندس الفرنسي ريمي دو شالار وفريقه كاميرا دقيقة على نظارة عادية تُرسل عبر الذكاء الاصطناعي تضاريس المكان على شكل نبضات لمسية فوق حزام قطني في ظهر المستخدم. للانتباه: الجهاز اللمسي يكمل العصا البيضاء وكلب الإرشاد ولا يعوضهما.",
+    "en": "Artha France designed, for blind and partially sighted people, a small camera on glasses that turns the surroundings into tingles on a belt. With training the brain learns to read these sensations. It was distinguished at the 2024 Concours Lépine. Keep in mind: A touch device complements the white cane and the guide dog; it does not replace them.",
+    "has": "Artha France عدلت للعميان كاميرا صغيرة فوق النظاظير تحول اللي گدامك لنبضات فحزام على الظهر. مع التدريب الدماغ يتعلم يفهمها. خذات جايزة فمسابقة Lépine فـ 2024. خلي فبالك: الجهاز يعاون العصا البيضة، ما يعوضها."
+   },
+   "keywords": [
+    "artha",
+    "aveugle",
+    "aveugles",
+    "malvoyant",
+    "blind",
+    "vision",
+    "toucher",
+    "touch",
+    "ceinture",
+    "belt",
+    "lunettes",
+    "glasses",
+    "lépine",
+    "handicap",
+    "مكفوف",
+    "مكفوفين",
+    "اعمي",
+    "العميان",
+    "لمس",
+    "حزام",
+    "نظارات"
+   ],
+   "route": "#fa/artha",
+   "origin": "INV. 05 · app.js",
+   "fiction": false,
+   "links": [
+    {
+     "label": "Concours Lépine : Artha, aide aux déficients visuels, primée",
+     "publisher": "Handicap.fr",
+     "url": "https://informations.handicap.fr/a-artha-ceinture-lunette-lepine-aveugle-concours-36675.php"
+    },
+    {
+     "label": "Louis Lépine (création du concours en 1901)",
+     "publisher": "Wikipédia (source secondaire)",
+     "url": "https://en.wikipedia.org/wiki/Louis_L%C3%A9pine"
+    }
+   ],
+   "caution": {
+    "fr": "La date de création du concours repose sur une source secondaire. Le rôle de la plasticité cérébrale n’a pas de source dédiée.",
+    "ar": "تاريخ إنشاء المسابقة من مصدر ثانوي، ودور مرونة الدماغ دون مصدر خاص.",
+    "en": "The contest creation date comes from a secondary source; the role of brain plasticity has no dedicated source.",
+    "has": "شي من المعلومات ما عندو مصدر مباشر."
+   },
+   "action": {
+    "type": "fiche",
+    "target": "artha"
+   }
+  },
+  {
+   "id": "ocean",
+   "title": {
+    "fr": "The Ocean Cleanup & Mr Turbino — Lépine 2026",
+    "ar": "تنظيف الأنهار والمحيطات: Ocean Cleanup و Mr Turbino",
+    "en": "The Ocean Cleanup and Mr Turbino",
+    "has": "تنظيف البحر: Ocean Cleanup و Mr Turbino"
+   },
+   "content": {
+    "fr": "Interception du plastique fluvial par The Ocean Cleanup et aspiration des microplastiques pensée, selon son inventeur, pour épargner la faune marine (Mr Turbino, lauréat du Concours Lépine 2026). Au bord du fleuve, une barrière guide les déchets vers un collecteur. En mer, le défi change d’échelle : séparer des fragments minuscules tout en ménageant le plancton. The Ocean Cleanup, fondée en 2013, a présenté en 2019 son Interceptor, un collecteur fluvial alimenté par le soleil. En mai 2026, Mr Turbino, un aspirateur sous-marin, remporte le premier prix du Concours Lépine. Intercepter en rivière permet de retenir des déchets avant leur arrivée en mer. À garder en tête : Prévenir les rejets reste indispensable.",
+    "ar": "يجمع هذا المعروض بين اعتراض البلاستيك في الأنهار قبل وصوله للبحر عبر The Ocean Cleanup، والابتكار الفرنسي Mr Turbino الفائز بالجائزة الكبرى لليبين مايو 2026 لجذب اللدائن الدقيقة دون سحب الكائنات البحرية. للانتباه: يبقى منع رمي النفايات ضروريا.",
+    "en": "The Ocean Cleanup, founded in 2013, presented in 2019 its Interceptor, a solar-powered river collector that stops waste before it reaches the sea. In May 2026 Mr Turbino, an underwater vacuum cleaner, won first prize at the Concours Lépine. Keep in mind: Preventing waste from being released remains essential.",
+    "has": "Ocean Cleanup تأسست فـ 2013 وعندها آلة تخدم بالشمس تحصر الأوساخ فالنهر گبل توصل البحر. وفمايو 2026 خذا Mr Turbino، مكنسة تحت الماء، الجايزة الأولى فمسابقة Lépine. خلي فبالك: الأهم ما ترمى الأوساخ من الأصل."
+   },
+   "keywords": [
+    "ocean",
+    "océan",
+    "cleanup",
+    "turbino",
+    "mer",
+    "sea",
+    "rivière",
+    "river",
+    "fleuve",
+    "déchets",
+    "waste",
+    "microplastiques",
+    "microplastics",
+    "pollution",
+    "interceptor",
+    "محيط",
+    "البحر",
+    "نهر",
+    "النفايات",
+    "اوساخ",
+    "تلوث"
+   ],
+   "route": "#fa/ocean",
+   "origin": "INV. 06 · app.js",
+   "fiction": false,
+   "links": [
+    {
+     "label": "The Ocean Cleanup (fondation en 2013)",
+     "publisher": "Wikipédia (source secondaire)",
+     "url": "https://en.wikipedia.org/wiki/The_Ocean_Cleanup"
+    },
+    {
+     "label": "The Ocean Cleanup launches system to catch plastic waste in rivers",
+     "publisher": "Dezeen",
+     "url": "https://www.dezeen.com/2019/10/29/ocean-cleanup-interceptor-river-plastic-pollution/"
+    },
+    {
+     "label": "Le concours Lépine récompense Mr Turbino",
+     "publisher": "Ouest-France",
+     "url": "https://www.ouest-france.fr/environnement/le-concours-lepine-recompense-mr-turbino-un-aspirateur-sous-marin-de-dechets-et-microplastiques-b166dfb0-4c9f-11f1-9125-f2209e13d826"
+    },
+    {
+     "label": "Mr Turbino (description par son inventeur)",
+     "publisher": "Site officiel du projet",
+     "url": "https://mrturbino.com/"
+    }
+   ],
+   "caution": {
+    "fr": "La préservation de la faune marine est une affirmation de l’inventeur, non évaluée de façon indépendante.",
+    "ar": "الحفاظ على الكائنات البحرية ادعاء من المخترع لم يقيمه طرف مستقل.",
+    "en": "That marine life is spared is the inventor’s claim, not independently assessed.",
+    "has": "كلام حماية الحوت گالو صاحب الاختراع، ما تأكد منو حد آخر."
+   },
+   "action": {
+    "type": "fiche",
+    "target": "ocean"
+   }
+  },
+  {
+   "id": "vaccin",
+   "title": {
+    "fr": "Vaccins anticancéreux personnalisés à ARNm",
+    "ar": "لقاحات السرطان الشخصية بتقنية mRNA",
+    "en": "Personalised mRNA cancer vaccines",
+    "has": "فاكسين السرطان على گد المريض"
+   },
+   "content": {
+    "fr": "Souvenir imaginé de 2046 (fiction). Vaccins conçus sur mesure selon le génome de la tumeur de chaque patient pour entraîner le système immunitaire et réduire le risque de rechute. En 2046, on se souvient du jour où les vaccins anticancéreux personnalisés sont devenus un traitement courant après la chirurgie. La tumeur est séquencée, un vaccin unique est fabriqué en quelques semaines, et le système immunitaire apprend à reconnaître ce cancer-là. Établi en 2026 : En 2026, le suivi à cinq ans d'un essai de phase 2b associant un vaccin ARN messager personnalisé (Moderna et MSD) à l'immunothérapie montre un risque de récidive ou de décès réduit de 49 % chez des patients atteints de mélanome. En août 2026, un essai de phase 3 sur le mélanome atteint son objectif principal. D'autres essais, notamment sur le cancer du poumon, se poursuivent. Ce qui reste imaginé : Que ces vaccins soient devenus un traitement courant après la chirurgie. À garder en tête : C'est un souvenir de 2046, pas encore un fait : l'autorisation des autorités sanitaires et le recul sur la survie restent à venir.",
+    "ar": "ذكرى متخيَّلة من 2046 (خيال). انطلاقاً من تسلسل الجينوم الفردي لورم كل مريض، يتجه علاج الأورام خلال الثلاثينيات لتصنيع لقاح mRNA مفصّل لكل حالة يدرّب الخلايا التائية على مهاجمة الورم بدقة عالية. ما يبقى متخيَّلا: أن تصبح هذه اللقاحات علاجا معتادا بعد الجراحة. للانتباه: لم تتم بعد موافقة السلطات الصحية ولا معرفة أثرها على البقاء.",
+    "en": "Imagined memory from 2046 (fiction). In 2046 we remember personalised cancer vaccines becoming routine after surgery. In 2026, a phase 2b melanoma trial of a personalised mRNA vaccine (Moderna and MSD) with immunotherapy showed a 49% lower risk of relapse or death at five years. Still imagined: That these vaccines have become a routine treatment after surgery. Keep in mind: Health authority approval and long-term survival data are still to come.",
+    "has": "هاذي ذكرى متخيلة من 2046، ماهي حقيقة. فـ 2046 فاكسين السرطان ولى علاج عادي بعد العملية، يتعدل لكل مريض على حدة. لكن فـ 2026 هاذ مازال فالتجارب. اللي مازال خيال: إنها ولات علاج عادي بعد العملية. خلي فبالك: مازال ما تقبل رسميا."
+   },
+   "keywords": [
+    "vaccin",
+    "vaccine",
+    "cancer",
+    "tumeur",
+    "tumor",
+    "arn",
+    "mrna",
+    "mélanome",
+    "moderna",
+    "santé",
+    "health",
+    "لقاح",
+    "لقاحات",
+    "السرطان",
+    "ورم",
+    "فاكسين",
+    "صحه"
+   ],
+   "route": "#fa/vaccin",
+   "origin": "INV. 07 · app.js",
+   "fiction": true,
+   "links": [
+    {
+     "label": "Five-year data for intismeran autogene with pembrolizumab (phase 2b)",
+     "publisher": "Merck",
+     "url": "https://www.merck.com/news/moderna-merck-announce-5-year-data-for-intismeran-autogene-in-combination-with-keytruda-pembrolizumab-demonstrated-sustained-improvement-in-the-primary-endpoint-of-recurrence-free-survival-i/"
+    },
+    {
+     "label": "Phase 3 INTerpath-001 met endpoints (19 août 2026)",
+     "publisher": "Merck et Moderna",
+     "url": "https://www.merck.com/news/merck-and-moderna-announce-phase-3-interpath-001-trial-of-intismeran-autogene-plus-keytruda-met-endpoints-of-recurrence-free-survival-rfs-and-distant-metastasis-free-survival-dmfs-in-patient/"
+    },
+    {
+     "label": "INTerpath clinical program backgrounder",
+     "publisher": "Merck et Moderna",
+     "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/08/Merck-Moderna_INTerpath_Clinical-Program-Backgrounder.pdf"
+    }
+   ],
+   "caution": null,
+   "action": {
+    "type": "fiche",
+    "target": "vaccin"
+   }
+  },
+  {
+   "id": "eau",
+   "title": {
+    "fr": "Moissonneurs d'eau atmosphérique solaires à MOFs",
+    "ar": "حاصدات المياه من الهواء بمواد MOF",
+    "en": "Solar water harvesters using MOFs",
+    "has": "استخراج الماء من الهوا"
+   },
+   "content": {
+    "fr": "Souvenir imaginé de 2046 (fiction). Extraction d'eau potable pure directement à partir de l'air sec du désert grâce à la seule énergie solaire et aux structures métallo-organiques (MOFs). Nous avons vu des villages des zones arides équipés de collecteurs à MOF. La nuit, le matériau capte l'humidité de l'air ; au matin, la chaleur du soleil libère quelques litres d'eau potable. Établi en 2026 : En 2017, un prototype à MOF récolte de l'eau dans un air très sec avec la seule chaleur du soleil. Le prix Nobel de chimie 2025 consacre la famille de matériaux qui rend cela possible. Ce qui reste imaginé : Des villages entiers équipés de collecteurs, produisant plusieurs litres d'eau potable. À garder en tête : En 2026, les quantités récoltées restent faibles et les matériaux coûtent cher. Le souvenir de 2046 suppose des progrès sur les deux fronts.",
+    "ar": "ذكرى متخيَّلة من 2046 (خيال). بناءً على الكيمياء الشبكية الحائزة على نوبل الكيمياء 2025، تتيح أجهزة شمسية لا مركزية استخلاص مياه شرب فائقة النقاء مباشرة من الهواء الصحراوي الجاف. ما يبقى متخيَّلا: قرى كاملة مجهزة بالحاصدات وتنتج عدة لترات من ماء الشرب. للانتباه: في 2026 تبقى الكميات المحصودة ضئيلة والمواد مكلفة.",
+    "en": "Imagined memory from 2046 (fiction). In 2046 we saw dry villages with MOF collectors: at night the material traps humidity, in the morning the sun’s heat releases drinking water. In 2017 a prototype already harvested water from very dry air using only solar heat. Still imagined: Whole villages equipped with collectors producing several litres of drinking water. Keep in mind: In 2026 the yields remain small and the materials expensive.",
+    "has": "هاذي ذكرى متخيلة من 2046، ماهي حقيقة. فـ 2046 شفنا گرى يابسة تجبد الماء من الهوا: المادة تلم الرطوبة فالليل والشمس تطلعها ماء للشرب. لكن هاذ مازال ما وقع بهاذ الحجم. اللي مازال خيال: گرى كاملة عندها هاذ الآلات. خلي فبالك: فـ 2026 الماء اللي يطلع گليل والمادة غالية."
+   },
+   "keywords": [
+    "eau",
+    "water",
+    "désert",
+    "desert",
+    "mof",
+    "potable",
+    "drinking",
+    "humidité",
+    "humidity",
+    "soif",
+    "sécheresse",
+    "ماء",
+    "الماء",
+    "مياه",
+    "الصحراء",
+    "الهوا",
+    "رطوبه",
+    "عطش",
+    "جفاف"
+   ],
+   "route": "#fa/eau",
+   "origin": "INV. 08 · app.js",
+   "fiction": true,
+   "links": [
+    {
+     "label": "Water harvesting from air with metal-organic frameworks powered by natural sunlight (2017)",
+     "publisher": "Science, notice PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28408720/"
+    },
+    {
+     "label": "Press release: Nobel Prize in Chemistry 2025",
+     "publisher": "NobelPrize.org",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2025/press-release/"
+    }
+   ],
+   "caution": null,
+   "action": {
+    "type": "fiche",
+    "target": "eau"
+   }
+  },
+  {
+   "id": "ia",
+   "title": {
+    "fr": "IA Frugale & Puces Neuromorphiques — AFNOR SPEC 2314",
+    "ar": "الذكاء الاصطناعي الرشيد والرقائق العصبية",
+    "en": "Frugal AI and neuromorphic chips",
+    "has": "الذكاء الاصطناعي المقتصد"
+   },
+   "content": {
+    "fr": "Souvenir imaginé de 2046 (fiction). Référentiel AFNOR SPEC 2314 et puces neuromorphiques bio-inspirées dont les concepteurs annoncent, sur certaines tâches, jusqu'à 100 fois moins d'énergie. En 2046, les assistants tiennent dans des puces qui consomment autant qu'une veilleuse. On lisait l'énergie d'une IA comme on lit une étiquette nutritionnelle. Établi en 2026 : En 2024, l'AFNOR publie un référentiel pour mesurer et réduire l'impact environnemental de l'IA, dite IA frugale. Les puces neuromorphiques, comme Loihi d'Intel ou NorthPole d'IBM, calculent par impulsions et consomment bien moins que les processeurs graphiques sur certaines tâches. Ce qui reste imaginé : Des assistants complets tournant sur des puces aussi sobres qu'une veilleuse. À garder en tête : En 2026, ces puces restent expérimentales et les outils pour les programmer sont loin d’être mûrs.",
+    "ar": "ذكرى متخيَّلة من 2046 (خيال). في مقابل استنزاف الطاقة في مراكز البيانات، يتقاطع المعيار الفرنسي AFNOR SPEC 2314 مع العتاد العصبي المستوحى من الدماغ لتوفير ذكاء اصطناعي محلي رفيق بالمناخ. ما يبقى متخيَّلا: مساعدات كاملة تعمل على رقائق بتقشف مصباح ليلي. للانتباه: في 2026 لا تزال هذه الرقائق تجريبية وأدوات برمجتها غير ناضجة.",
+    "en": "Imagined memory from 2046 (fiction). In 2046 assistants fit on chips that use as little as a night light. In 2024 AFNOR published a reference framework to measure and reduce the environmental impact of AI, and neuromorphic chips already use far less energy than graphics processors on some tasks. Still imagined: Full assistants running on chips as sober as a night light. Keep in mind: In 2026 these chips are still experimental and their programming tools immature.",
+    "has": "هاذي ذكرى متخيلة من 2046، ماهي حقيقة. فـ 2046 المساعدين يخدمو فرقاقات تاكل كهربا گليلة ياسر كيف الونيسة. وفـ 2024 عدلت AFNOR مرجع لقياس وتنقيص أثر الذكاء الاصطناعي على البيئة. اللي مازال خيال: مساعدين كاملين على رقاقة صغيرة. خلي فبالك: فـ 2026 هاذ الرقاقات مازالت تجريبية."
+   },
+   "keywords": [
+    "ia",
+    "ai",
+    "intelligence artificielle",
+    "artificial intelligence",
+    "frugale",
+    "frugal",
+    "neuromorphique",
+    "neuromorphic",
+    "puce",
+    "chip",
+    "énergie",
+    "afnor",
+    "loihi",
+    "northpole",
+    "ذكاء",
+    "اصطناعي",
+    "رقائق",
+    "رقاقه",
+    "مقتصد"
+   ],
+   "route": "#fa/ia",
+   "origin": "INV. 09 · app.js",
+   "fiction": true,
+   "links": [
+    {
+     "label": "A reference framework to reduce the environmental impact of AI (AFNOR Spec 2314)",
+     "publisher": "AFNOR",
+     "url": "https://www.afnor.org/en/news/artificial-intelligence/reference-framework-reduce-environmental-impact-ai/"
+    },
+    {
+     "label": "A new chip architecture points to faster, more energy-efficient AI (NorthPole)",
+     "publisher": "IBM Research",
+     "url": "https://research.ibm.com/blog/northpole-ibm-ai-chip"
+    },
+    {
+     "label": "Intel builds world’s largest neuromorphic system (Loihi 2)",
+     "publisher": "Intel",
+     "url": "https://intel.com/content/www/us/en/newsroom/news/intel-builds-worlds-largest-neuromorphic-system.html"
+    }
+   ],
+   "caution": null,
+   "action": {
+    "type": "fiche",
+    "target": "ia"
+   }
+  },
+  {
+   "id": "lisa",
+   "title": {
+    "fr": "Observatoire Spatial ESA LISA",
+    "ar": "مرصد LISA للموجات الثقالية",
+    "en": "LISA, a gravitational wave observatory in space",
+    "has": "مرصد LISA فالفضاء"
+   },
+   "content": {
+    "fr": "Souvenir imaginé de 2046 (fiction). Triangle laser spatial de 2,5 millions de km conçu pour détecter les ondes gravitationnelles émises par les trous noirs. Nous nous rappelons le premier « son » capté par LISA : deux trous noirs géants qui fusionnent au fond de l'univers, enregistrés depuis l'espace. Toute la salle s'était tue. Établi en 2026 : Mission adoptée par l'Agence spatiale européenne en janvier 2024. Lancement prévu vers 2035, à bord d’une fusée Ariane 6. Ce qui reste imaginé : La première détection par LISA et la salle qui se tait. À garder en tête : En 2026, LISA est en construction. Ses premières détections restent à venir.",
+    "ar": "ذكرى متخيَّلة من 2046 (خيال). تطلق وكالة الفضاء الأوروبية ثلاث مركبات تتبادل 6 أشعة ليزر عبر ملايين الكيلومترات للإنصات لتموجات الزمكان الناتجة عن اندماج الثقوب السوداء الفائقة. ما يبقى متخيَّلا: أول رصد لـ LISA والقاعة التي يسودها الصمت. للانتباه: في 2026 لا يزال LISA قيد البناء.",
+    "en": "Imagined memory from 2046 (fiction). In 2046 we recall the first “sound” caught by LISA: two giant black holes merging. The mission was adopted by the European Space Agency in January 2024, with a launch planned around 2035: three spacecraft linked by lasers over 2.5 million km. Still imagined: LISA’s first detection and the room falling silent. Keep in mind: In 2026 LISA is still being built.",
+    "has": "هاذي ذكرى متخيلة من 2046، ماهي حقيقة. LISA ثلاث أقمار تربطهم أشعة ليزر باش تسمع تلاقي الثقوب السودا. وكالة الفضاء الأوروبية قبلتها فـ 2024 والإطلاق متوقع شي 2035. اللي مازال خيال: أول إشارة تلتقطها LISA. خلي فبالك: فـ 2026 LISA مازالت تنبنى."
+   },
+   "keywords": [
+    "lisa",
+    "ondes gravitationnelles",
+    "gravitational waves",
+    "trous noirs",
+    "black holes",
+    "laser",
+    "esa",
+    "satellite",
+    "موجات",
+    "ثقاليه",
+    "الثقوب",
+    "السوداء",
+    "ليزر",
+    "اقمار"
+   ],
+   "route": "#fa/lisa",
+   "origin": "INV. 10 · app.js",
+   "fiction": true,
+   "links": [
+    {
+     "label": "Capturing the ripples of spacetime: LISA gets go-ahead",
+     "publisher": "Agence spatiale européenne",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/LISA/Capturing_the_ripples_of_spacetime_LISA_gets_go-ahead"
+    }
+   ],
+   "caution": null,
+   "action": {
+    "type": "fiche",
+    "target": "lisa"
+   }
+  },
+  {
+   "id": "fusion",
+   "title": {
+    "fr": "Réacteur à Fusion Magnétique ITER — Q ≥ 10",
+    "ar": "الاندماج النووي: مشروع ITER",
+    "en": "ITER magnetic fusion reactor",
+    "has": "الاندماج النووي: ITER"
+   },
+   "content": {
+    "fr": "Souvenir imaginé de 2046 (fiction). Démonstration d'un gain énergétique net par fusion nucléaire propre (Q ≥ 10), ouvrant la voie aux centrales électriques du futur. Le souvenir est net sur un point : la salle de contrôle d'ITER qui applaudit, et l'écran qui affiche Q = 10. Le reste se brouille déjà. Établi en 2026 : ITER est construit à Saint-Paul-lez-Durance, dans les Bouches-du-Rhône, par une coopération de plus de 30 pays. Objectif : produire 500 mégawatts de puissance de fusion à partir de 50 mégawatts injectés. Le calendrier révisé en 2024 prévoit les premières expériences deutérium-tritium vers 2039. Ce qui reste imaginé : La réussite de Q = 10 dans ITER et les applaudissements. À garder en tête : ITER ne produira pas d'électricité. C'est une expérience qui doit ouvrir la voie à de futures centrales.",
+    "ar": "ذكرى متخيَّلة من 2046 (خيال). في موقع كاداراش بجنوب فرنسا، تتضافر خبرات دولية لتشغيل أكبر مفاعل توكاماك مغناطيسي في التاريخ لإثبات الكسب الصافي للبلازما (Q ≥ 10) تمهيداً لمحطات الكهرباء التجريبية. ما يبقى متخيَّلا: نجاح تحقيق Q = 10 في ITER والتصفيق. للانتباه: لن ينتج ITER الكهرباء: إنه تجربة تمهد لمحطات مستقبلية.",
+    "en": "Imagined memory from 2046 (fiction). In 2046 we remember the ITER control room applauding as the screen shows Q = 10. ITER is being built in the south of France by more than 30 countries, aiming for 500 MW of fusion power from 50 MW injected. First deuterium-tritium experiments are planned around 2039. Still imagined: ITER actually reaching Q = 10, and the applause. Keep in mind: ITER will not produce electricity; it is an experiment meant to open the way to future plants.",
+    "has": "هاذي ذكرى متخيلة من 2046، ماهي حقيقة. ITER مشروع فجنوب فرنسا تشارك فيه أكثر من 30 دولة. الهدف يطلع 500 ميغاوات من 50 ميغاوات. التجارب الكبيرة متوقعة شي 2039. اللي مازال خيال: إن ITER وصل Q = 10. خلي فبالك: ITER ما لاهي يعطي كهربا، هو غير تجربة."
+   },
+   "keywords": [
+    "fusion",
+    "iter",
+    "nucléaire",
+    "nuclear",
+    "tokamak",
+    "cadarache",
+    "provence",
+    "plasma",
+    "énergie",
+    "energy",
+    "étoile",
+    "اندماج",
+    "نووي",
+    "الطاقه",
+    "مفاعل",
+    "كهربا"
+   ],
+   "route": "#fa/fusion",
+   "origin": "INV. 11 · app.js",
+   "fiction": true,
+   "links": [
+    {
+     "label": "ITER in a few lines",
+     "publisher": "ITER Organization",
+     "url": "https://www.iter.org/few-lines"
+    },
+    {
+     "label": "Baseline 2024, press conference summary",
+     "publisher": "ITER Organization",
+     "url": "https://iter.org/sites/default/files/media/2024-07/baseline_press_conference_summary_july-2024_b.pdf"
+    }
+   ],
+   "caution": null,
+   "action": {
+    "type": "fiche",
+    "target": "fusion"
+   }
+  },
+  {
+   "id": "basalte",
+   "title": {
+    "fr": "Minéralisation du CO₂ dans le basalte — CarbFix & DAC+S",
+    "ar": "تحويل ثاني أكسيد الكربون إلى صخر",
+    "en": "Turning CO₂ into stone in basalt",
+    "has": "تحويل الكربون لحجرة"
+   },
+   "content": {
+    "fr": "Souvenir imaginé de 2046 (fiction). Capture directe du CO₂ atmosphérique et injection dans le basalte pour le transformer définitivement en roche de calcite solide. En 2046, des sites en Islande et dans d'autres régions volcaniques stockent sous forme de roche une partie du CO₂ capté dans l'air. Les guides racontaient que la pierre « respirait à l'envers ». Établi en 2026 : En Islande, le projet CarbFix injecte du CO₂ dans le basalte depuis 2012. Une étude publiée dans Science en 2016 montre que plus de 95 % du gaz injecté se minéralise en moins de deux ans. Le CNRS de Toulouse figure parmi les partenaires scientifiques fondateurs du projet. Ce qui reste imaginé : Un stockage dans la roche déployé sur plusieurs sites, à partir de CO₂ capté dans l'air. À garder en tête : Capter le CO₂ dans l'air demande beaucoup d'énergie. C'est un complément, jamais un substitut à la baisse des émissions.",
+    "ar": "ذكرى متخيَّلة من 2046 (خيال). بمشاركة تأسيسية من المركز الوطني للبحث العلمي في تولوز (CNRS)، يذيب مشروع CarbFix ثاني أكسيد الكربون ويحقنه في البازلت البركاني ليتحول دائماً إلى صخر كربونات صلب. ما يبقى متخيَّلا: انتشار التخزين في الصخر في مواقع عديدة انطلاقا من كربون الهواء. للانتباه: التقاط الكربون من الهواء يستهلك طاقة كبيرة، وهو مكمل لا يعوض خفض الانبعاثات.",
+    "en": "Imagined memory from 2046 (fiction). In 2046 sites in volcanic regions store as rock part of the CO₂ captured from the air. In Iceland CarbFix has injected CO₂ into basalt since 2012; a 2016 Science study showed more than 95% of the gas turned into minerals in under two years. Still imagined: Rock storage deployed at many sites using CO₂ taken from the air. Keep in mind: Capturing CO₂ from air takes a lot of energy: a complement to cutting emissions, never a substitute.",
+    "has": "هاذي ذكرى متخيلة من 2046، ماهي حقيقة. فإيسلندا مشروع CarbFix يدخل غاز CO₂ فحجرة البازلت من 2012، وأكثر من 95% منو يولي حجرة فأقل من عامين. الباقي ذكرى متخيلة من 2046. اللي مازال خيال: إن هاذ التخزين انتشر فبلدان ياسرة. خلي فبالك: يلزمو طاقة ياسرة، وما يعوض تنقيص الدخان."
+   },
+   "keywords": [
+    "basalte",
+    "basalt",
+    "co2",
+    "carbone",
+    "carbon",
+    "pierre",
+    "stone",
+    "roche",
+    "rock",
+    "carbfix",
+    "islande",
+    "iceland",
+    "climat",
+    "climate",
+    "émissions",
+    "بازلت",
+    "كربون",
+    "الكربون",
+    "صخر",
+    "حجره",
+    "مناخ",
+    "ايسلندا"
+   ],
+   "route": "#fa/basalte",
+   "origin": "INV. 12 · app.js",
+   "fiction": true,
+   "links": [
+    {
+     "label": "Rapid carbon mineralization for permanent disposal of CO₂ emissions (2016)",
+     "publisher": "Science, notice ADS",
+     "url": "https://ui.adsabs.harvard.edu/abs/2016Sci...352.1312M"
+    },
+    {
+     "label": "Our story",
+     "publisher": "Carbfix",
+     "url": "https://carbfix.com/our-story"
+    }
+   ],
+   "caution": null,
+   "action": {
+    "type": "fiche",
+    "target": "basalte"
+   }
+  },
+  {
+   "id": "musee",
+   "title": {
+    "fr": "Présentation du musée",
+    "ar": "التعريف بالمتحف",
+    "en": "About the museum",
+    "has": "شنه هو هاذ المتحف"
+   },
+   "content": {
+    "fr": "Le Musée des Réussites de l’Humanité (2006–2046) réunit six réussites documentées et six souvenirs imaginés de 2046. Ils sont répartis en quatre salles et se visitent en 2D ou dans un palais en 3D. Projet de La Nuit de l’Info 2026.",
+    "ar": "متحف نجاحات الإنسانية (2006–2046) يجمع ستة نجاحات موثقة وست ذكريات متخيَّلة من 2046، موزعة على أربع قاعات، وتزار بالعرض ثنائي الأبعاد أو في قصر ثلاثي الأبعاد. مشروع ليلة المعلوماتية 2026.",
+    "en": "The Museum of Humanity’s Achievements (2006–2046) gathers six documented achievements and six imagined memories from 2046, in four rooms. Visit it in 2D or in a 3D palace. A Nuit de l’Info 2026 project.",
+    "has": "هاذ متحف نجاحات الإنسانية من 2006 حتى 2046. فيه 6 نجاحات حقيقية و6 ذكريات متخيلة من 2046، مقسومين على 4 قاعات. تگد تزوره 2D ولا 3D."
+   },
+   "keywords": [
+    "musée",
+    "museum",
+    "présentation",
+    "about",
+    "c'est quoi",
+    "site",
+    "متحف",
+    "المتحف",
+    "التعريف",
+    "مووقع",
+    "الموقع"
+   ],
+   "route": "#fa/musee",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": {
+    "type": "scroll",
+    "target": "#recit"
+   }
+  },
+  {
+   "id": "pieces",
+   "title": {
+    "fr": "La liste des douze pièces",
+    "ar": "قائمة المعروضات الاثني عشر",
+    "en": "List of the twelve exhibits",
+    "has": "لائحة المعروضات"
+   },
+   "content": {
+    "fr": "Pièces documentées : CRISPR, Open Food Facts, l’enzyme PETase, le télescope James Webb, Artha France, The Ocean Cleanup. Souvenirs de 2046 (fiction) : vaccins à ARNm, eau tirée de l’air, IA frugale, LISA, fusion ITER, CO₂ changé en pierre.",
+    "ar": "المعروضات الموثقة: CRISPR وOpen Food Facts وإنزيم PETase وتلسكوب جيمس ويب وArtha France وOcean Cleanup. ذكريات 2046 (خيال): لقاحات mRNA وماء من الهواء وذكاء اصطناعي رشيد وLISA واندماج ITER وكربون يتحول إلى صخر.",
+    "en": "Documented exhibits: CRISPR, Open Food Facts, the PETase enzyme, James Webb telescope, Artha France, The Ocean Cleanup. Memories from 2046 (fiction): mRNA vaccines, water from air, frugal AI, LISA, ITER fusion, CO₂ turned into stone.",
+    "has": "الحقيقيين: CRISPR وOpen Food Facts وPETase وجيمس ويب وArtha وOcean Cleanup. ذكريات 2046 (خيال): فاكسين السرطان، الماء من الهوا، الذكاء المقتصد، LISA، ITER، وحجرة الكربون."
+   },
+   "keywords": [
+    "pièces",
+    "liste",
+    "exhibits",
+    "list",
+    "exposition",
+    "expositions",
+    "collection",
+    "voir",
+    "œuvres",
+    "معروضات",
+    "المعروضات",
+    "قائمه",
+    "لايحه",
+    "معرض",
+    "قطع"
+   ],
+   "route": "#fa/pieces",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": {
+    "type": "scroll",
+    "target": "#expositions"
+   }
+  },
+  {
+   "id": "visites",
+   "title": {
+    "fr": "Les visites guidées",
+    "ar": "الزيارات المصحوبة",
+    "en": "Guided tours",
+    "has": "الزيارة مع دليل"
+   },
+   "content": {
+    "fr": "Trois parcours commentés par Mnémo : Express 2 min (James Webb, Artha, LISA), Passé → Futur (CRISPR, Open Food Facts, vaccins, IA frugale) et Espoir Climat & Science (océan, eau, basalte, fusion). Ils commencent dans la section « Visites guidées ».",
+    "ar": "ثلاثة مسارات تعلق عليها Mnémo: السريع دقيقتان (ويب وArtha وLISA)، ومن الماضي إلى المستقبل (CRISPR وOpen Food Facts واللقاحات والذكاء الرشيد)، وأمل المناخ والعلم (المحيط والماء والبازلت والاندماج).",
+    "en": "Three tours narrated by Mnémo: 2-minute Express (Webb, Artha, LISA), Past → Future (CRISPR, Open Food Facts, vaccines, frugal AI) and Climate & Science Hope (ocean, water, basalt, fusion). Start them in the guided tours section.",
+    "has": "عندنا 3 زيارات مع Mnémo: السريعة دقيقتين (ويب وArtha وLISA)، ومن الماضي للمستقبل (CRISPR وOpen Food Facts والفاكسين والذكاء)، وأمل المناخ (البحر والماء والبازلت وITER)."
+   },
+   "keywords": [
+    "visite",
+    "visites",
+    "guidée",
+    "parcours",
+    "tour",
+    "guided",
+    "guide",
+    "commencer",
+    "start",
+    "mnémo",
+    "زياره",
+    "الزيارات",
+    "جوله",
+    "دليل",
+    "مسار",
+    "ابدا",
+    "نبدا"
+   ],
+   "route": "#fa/visites",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": {
+    "type": "tour",
+    "target": "guide"
+   }
+  },
+  {
+   "id": "salles",
+   "title": {
+    "fr": "Les quatre salles",
+    "ar": "القاعات الأربع",
+    "en": "The four rooms",
+    "has": "القاعات الأربعة"
+   },
+   "content": {
+    "fr": "Salle I, Savants Fous, Génie & Concours Lépine : James Webb, Artha, LISA. Salle II, Vivant & Résilience Climatique : océan, eau, basalte. Salle III, Collectifs, Santé & Sobriété : Open Food Facts, vaccins, IA frugale. Salle IV, Hasards Heureux & Percées : CRISPR, PETase, fusion.",
+    "ar": "القاعة 1، العلماء والعبقرية: ويب وArtha وLISA. القاعة 2، الحياة ومقاومة المناخ: المحيط والماء والبازلت. القاعة 3، الجماعات والصحة: Open Food Facts واللقاحات والذكاء الرشيد. القاعة 4، المصادفات السعيدة: CRISPR وPETase والاندماج.",
+    "en": "Room I, Mad Scientists & Lépine Contest: Webb, Artha, LISA. Room II, Living World & Climate Resilience: ocean, water, basalt. Room III, Collectives, Health & Sobriety: Open Food Facts, vaccines, frugal AI. Room IV, Happy Accidents: CRISPR, PETase, fusion.",
+    "has": "القاعة 1: ويب وArtha وLISA. القاعة 2 (البيئة): البحر والماء والبازلت. القاعة 3 (الصحة): Open Food Facts والفاكسين والذكاء. القاعة 4 (الصدف): CRISPR وPETase وITER."
+   },
+   "keywords": [
+    "salle",
+    "salles",
+    "room",
+    "rooms",
+    "plan",
+    "map",
+    "où",
+    "where",
+    "trouver",
+    "find",
+    "aile",
+    "قاعه",
+    "القاعات",
+    "غرفه",
+    "خريطه",
+    "وين"
+   ],
+   "route": "#fa/salles",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": {
+    "type": "scroll",
+    "target": "#salles"
+   }
+  },
+  {
+   "id": "palais3d",
+   "title": {
+    "fr": "Le palais en 3D",
+    "ar": "القصر ثلاثي الأبعاد",
+    "en": "The 3D palace",
+    "has": "المتحف 3D"
+   },
+   "content": {
+    "fr": "Le bouton « Palais 3D », en haut de la page, ouvre la visite en trois dimensions : glissez pour regarder, touches W, A, S, D pour avancer, un cartel ouvre l’œuvre. Le mode éco-frugal reste en 2D, plus léger.",
+    "ar": "زر «Palais 3D» أعلى الصفحة يفتح الزيارة ثلاثية الأبعاد: اسحب للنظر، واستعمل المفاتيح W A S D للتحرك. وضع التوفير يبقى في العرض ثنائي الأبعاد الأخف.",
+    "en": "The “Palais 3D” button at the top opens the 3D visit: drag to look around, use W, A, S, D to move, and open a label to inspect a work. Eco mode stays in the lighter 2D view.",
+    "has": "اضغط على «Palais 3D» الفوگ باش تدخل المتحف 3D: اسحب باش تشوف، واستعمل W A S D باش تمشي. إلا كان تلفونك ضعيف خليك ف 2D."
+   },
+   "keywords": [
+    "3d",
+    "palais",
+    "palace",
+    "trois dimensions",
+    "déplacer",
+    "move",
+    "clavier",
+    "ثلاثي",
+    "الابعاد",
+    "قصر",
+    "تحرك",
+    "نمشي"
+   ],
+   "route": "#fa/palais3d",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": {
+    "type": "click",
+    "target": "[data-view=\"3d\"]"
+   }
+  },
+  {
+   "id": "accessibilite",
+   "title": {
+    "fr": "Accessibilité et mode éco",
+    "ar": "إمكانية الوصول ووضع التوفير",
+    "en": "Accessibility and eco mode",
+    "has": "تسهيل القراية ووضع التوفير"
+   },
+   "content": {
+    "fr": "Le bouton « Accessibilité » règle : contraste élevé, mode dyslexie, quatre tailles de texte, réduction des animations, mode éco-frugal pour la batterie, et le son. Le site se parcourt aussi au clavier.",
+    "ar": "زر «Accessibilité» يضبط: التباين العالي ووضع عسر القراءة وأربعة أحجام للنص وتقليل الحركة ووضع التوفير للبطارية والصوت. ويمكن تصفح الموقع بلوحة المفاتيح.",
+    "en": "The “Accessibility” button sets high contrast, dyslexia mode, four text sizes, reduced motion, an eco-frugal mode that saves battery, and sound. The site also works with a keyboard.",
+    "has": "زر «Accessibilité» يعطيك: التباين، تكبير الخط، وضع عسر القراية، تنقيص الحركة، وضع التوفير للباتري، والصوت."
+   },
+   "keywords": [
+    "accessibilité",
+    "accessibility",
+    "contraste",
+    "contrast",
+    "dyslexie",
+    "taille",
+    "texte",
+    "agrandir",
+    "animations",
+    "éco",
+    "eco",
+    "batterie",
+    "battery",
+    "son",
+    "sound",
+    "وصول",
+    "تباين",
+    "الخط",
+    "تكبير",
+    "بطاريه",
+    "باتري",
+    "صوت"
+   ],
+   "route": "#fa/accessibilite",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": {
+    "type": "click",
+    "target": "#a11y-open"
+   }
+  },
+  {
+   "id": "audio",
+   "title": {
+    "fr": "L’audioguide",
+    "ar": "الدليل الصوتي",
+    "en": "Audio guide",
+    "has": "الدليل بالصوت"
+   },
+   "content": {
+    "fr": "Chaque cartel propose une narration enregistrée : récit en français, récit en arabe, ou cartel intégral, avec la transcription à l’écran. La case « Écouter chaque étape de la visite » lance l’audioguide pendant les parcours.",
+    "ar": "كل بطاقة معروض تقدم تسجيلا صوتيا: بالفرنسية أو بالعربية، مع النص على الشاشة. وخانة «Écouter chaque étape» تشغل الدليل أثناء الزيارة.",
+    "en": "Each label offers recorded narration: a story in French, one in Arabic, or the full label, with the transcript on screen. A checkbox plays the audio guide during tours.",
+    "has": "كل معروض عندو تسجيل صوتي بالفرنسية ولا بالعربية، ومكتوب معاه. افتح المعروض واضغط على التشغيل."
+   },
+   "keywords": [
+    "audio",
+    "audioguide",
+    "écouter",
+    "listen",
+    "narration",
+    "voix",
+    "voice",
+    "arabe",
+    "son",
+    "صوت",
+    "صوتي",
+    "استماع",
+    "نسمع",
+    "تسجيل"
+   ],
+   "route": "#fa/audio",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": {
+    "type": "scroll",
+    "target": "#expositions"
+   }
+  },
+  {
+   "id": "memoire",
+   "title": {
+    "fr": "La mémoire qui s’efface : archiver un souvenir",
+    "ar": "الذاكرة التي تتلاشى: أرشفة ذكرى",
+    "en": "Fading memories: archiving a souvenir",
+    "has": "الذكريات اللي تتمحى"
+   },
+   "content": {
+    "fr": "La netteté des six souvenirs de 2046 baisse d’environ un point par minute de visite active, jamais sous 12 %. Ouvrez un souvenir et choisissez « Stabiliser ce souvenir » pour l’archiver. Les six archivés ouvrent l’Aube de 2046 et son certificat.",
+    "ar": "تنخفض وضوح ذكريات 2046 الست بنحو نقطة كل دقيقة من الزيارة ولا تقل عن 12%. افتح الذكرى واختر «Stabiliser ce souvenir» لأرشفتها. أرشفة الست تفتح فجر 2046 وشهادته.",
+    "en": "The six 2046 memories lose about one point of clarity per minute of active visit, never below 12%. Open a memory and choose “Stabiliser ce souvenir” to archive it. Archiving all six reveals the Dawn of 2046 and a certificate.",
+    "has": "ذكريات 2046 تبدا تتمحى شوي شوي. افتح الذكرى واضغط «Stabiliser ce souvenir» باش تحفظها. إلا حفظت الست تاخذ شهادة."
+   },
+   "keywords": [
+    "mémoire",
+    "memory",
+    "archiver",
+    "archive",
+    "stabiliser",
+    "stability",
+    "stabilité",
+    "souvenir",
+    "effacer",
+    "certificat",
+    "certificate",
+    "aube",
+    "jeu",
+    "ذاكره",
+    "ذكري",
+    "ذكريات",
+    "ارشفه",
+    "حفظ",
+    "شهاده",
+    "تتمحي"
+   ],
+   "route": "#fa/memoire",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": {
+    "type": "scroll",
+    "target": "#expositions"
+   }
+  },
+  {
+   "id": "mur",
+   "title": {
+    "fr": "Le mur participatif",
+    "ar": "الجدار التشاركي",
+    "en": "The participatory wall",
+    "has": "حيط الزوار"
+   },
+   "content": {
+    "fr": "Sur le mur, cliquez « Graver un souvenir du futur » : un texte de 180 caractères, une année et une signature facultative. Les plaques restent dans votre navigateur, elles ne sont envoyées à personne.",
+    "ar": "في الجدار اضغط «Graver un souvenir du futur»: نص من 180 حرفا وسنة وتوقيع اختياري. تبقى اللوحات في متصفحك ولا ترسل إلى أحد.",
+    "en": "On the wall, choose “Graver un souvenir du futur”: up to 180 characters, a year and an optional signature. Plaques stay in your browser and are sent to nobody.",
+    "has": "ف الحيط تگد تكتب ذكرى من المستقبل (180 حرف). تبقى ف تلفونك وما تتصيفط لحد."
+   },
+   "keywords": [
+    "mur",
+    "wall",
+    "graver",
+    "écrire",
+    "write",
+    "plaque",
+    "message",
+    "participer",
+    "جدار",
+    "الحيط",
+    "اكتب",
+    "نكتب",
+    "رساله",
+    "مشاركه"
+   ],
+   "route": "#fa/mur",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": {
+    "type": "scroll",
+    "target": "#mur"
+   }
+  },
+  {
+   "id": "horsligne",
+   "title": {
+    "fr": "Utiliser le musée hors ligne",
+    "ar": "استعمال المتحف دون إنترنت",
+    "en": "Using the museum offline",
+    "has": "المتحف بلا ريزو"
+   },
+   "content": {
+    "fr": "Après une première visite en ligne, le musée et cet assistant fonctionnent sans connexion. La 3D et chaque narration sont gardées sur l’appareil après leur première ouverture, pour ne pas télécharger ce que vous n’utilisez pas.",
+    "ar": "بعد زيارة أولى متصلة، يعمل المتحف وهذا المساعد دون إنترنت. يحفظ العرض ثلاثي الأبعاد وكل تسجيل صوتي على الجهاز بعد فتحه أول مرة، حتى لا يحمل ما لا تستعمله.",
+    "en": "After a first online visit, the museum and this assistant work with no connection. The 3D palace and each narration are stored after you first open them, so nothing you do not use gets downloaded.",
+    "has": "بعد ما تدخل مرة وحدة بالريزو، المتحف والمساعد يخدمو بلا ريزو. الـ 3D والأصوات يتحفظو بعد ما تفتحهم أول مرة."
+   },
+   "keywords": [
+    "hors ligne",
+    "offline",
+    "internet",
+    "connexion",
+    "connection",
+    "réseau",
+    "network",
+    "sans",
+    "انترنت",
+    "الريزو",
+    "ريزو",
+    "اتصال",
+    "بلا"
+   ],
+   "route": "#fa/horsligne",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": {
+    "type": "scroll",
+    "target": "#references"
+   }
+  },
+  {
+   "id": "confidentialite",
+   "title": {
+    "fr": "Vos données personnelles",
+    "ar": "بياناتك الشخصية",
+    "en": "Your personal data",
+    "has": "معلوماتك"
+   },
+   "content": {
+    "fr": "Aucun compte, aucun cookie publicitaire, aucun envoi. Vos réglages, souvenirs archivés, plaques et questions à l’assistant restent dans ce navigateur. La corbeille de l’assistant efface son historique.",
+    "ar": "لا حساب ولا ملفات تتبع ولا إرسال. إعداداتك وذكرياتك المؤرشفة ولوحاتك وأسئلتك تبقى في هذا المتصفح. زر سلة المهملات يمسح سجل المساعد.",
+    "en": "No account, no advertising cookies, nothing sent. Your settings, archived memories, plaques and questions stay in this browser. The assistant’s bin button erases its history.",
+    "has": "ما فم حساب وما نصيفطو شي. كل معلوماتك تبقى ف تلفونك، وزر المسح يمحي سجل المساعد."
+   },
+   "keywords": [
+    "données",
+    "data",
+    "personnelles",
+    "privacy",
+    "confidentialité",
+    "vie privée",
+    "cookie",
+    "compte",
+    "account",
+    "effacer",
+    "بيانات",
+    "خصوصيه",
+    "معلوماتي",
+    "حساب"
+   ],
+   "route": "#fa/confidentialite",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": null
+  },
+  {
+   "id": "sources",
+   "title": {
+    "fr": "Sources et fiabilité",
+    "ar": "المصادر والموثوقية",
+    "en": "Sources and reliability",
+    "has": "المصادر"
+   },
+   "content": {
+    "fr": "Chaque pièce cite ses références, avec les limites connues. Les faits documentés vont de 2006 à 2026 ; tout ce qui est situé en 2046 est une fiction signalée comme telle. La liste complète est en bas de page.",
+    "ar": "كل معروض يذكر مراجعه وحدودها المعروفة. الوقائع الموثقة بين 2006 و2026، وكل ما يقع في 2046 خيال مشار إليه. القائمة الكاملة أسفل الصفحة.",
+    "en": "Every exhibit lists its references and their known limits. Documented facts run from 2006 to 2026; anything set in 2046 is fiction and labelled as such. The full list is at the bottom of the page.",
+    "has": "كل معروض عندو مصادرو. اللي من 2006 حتى 2026 حقيقي، واللي ف 2046 خيال ومكتوب عليه."
+   },
+   "keywords": [
+    "source",
+    "sources",
+    "référence",
+    "fiable",
+    "reliable",
+    "vrai",
+    "faux",
+    "true",
+    "real",
+    "fiction",
+    "preuve",
+    "مصدر",
+    "مصادر",
+    "المصادر",
+    "حقيقي",
+    "صحيح",
+    "خيال",
+    "موثوق"
+   ],
+   "route": "#fa/sources",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": {
+    "type": "scroll",
+    "target": "#references"
+   }
+  },
+  {
+   "id": "assistant",
+   "title": {
+    "fr": "Comment répond cet assistant",
+    "ar": "كيف يجيب هذا المساعد",
+    "en": "How this assistant answers",
+    "has": "كيف يجاوب المساعد"
+   },
+   "content": {
+    "fr": "L’assistant tourne sur votre appareil, sans modèle distant : il cherche dans les fiches du musée (BM25, tolérant aux fautes), cite la source et affiche sa confiance. Sous le seuil, il dit qu’il ne sait pas. Il ne rédige pas de réponses libres.",
+    "ar": "يعمل المساعد على جهازك دون نموذج بعيد: يبحث في بطاقات المتحف مع تحمل الأخطاء، ويذكر المصدر ودرجة الثقة. وإذا لم يعرف قال ذلك. لا يؤلف أجوبة حرة.",
+    "en": "The assistant runs on your device with no remote model: it searches the museum’s records (BM25, typo tolerant), cites the source and shows its confidence. Below the threshold it says it does not know. It does not write free-form answers.",
+    "has": "المساعد يخدم ف تلفونك بلا ريزو: يدور ف معلومات المتحف ويعطيك المصدر. وإلا ما عرف يگولك ما نعرف."
+   },
+   "keywords": [
+    "assistant",
+    "fonctionne",
+    "how",
+    "algorithme",
+    "bm25",
+    "confiance",
+    "confidence",
+    "bot",
+    "chatbot",
+    "مساعد",
+    "المساعد",
+    "يجيب",
+    "ثقه",
+    "خوارزميه"
+   ],
+   "route": "#fa/assistant",
+   "origin": "guide du musée",
+   "links": [],
+   "caution": null,
+   "action": null
+  }
+ ]
+}

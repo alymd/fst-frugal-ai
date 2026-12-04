@@ -1,0 +1,904 @@
+{
+  "version": 1,
+  "thresholds": {
+    "intent": 0.75,
+    "rag": 0.42,
+    "corpus": 0.55
+  },
+  "intents": [
+    {
+      "id": "greeting",
+      "patterns": {
+        "has": [
+          "اشحالك",
+          "شحالك",
+          "ch7alak",
+          "2ch7alk"
+        ]
+      },
+      "responses": {
+        "has": "لباس، الحمد لله! اشحالك انت؟ كولي شنه نعاونك بيه هون؟"
+      }
+    },
+    {
+      "id": "news",
+      "patterns": {
+        "has": [
+          "اشطاري",
+          "شمطري",
+          "شطرى",
+          "chi6ra"
+        ]
+      },
+      "responses": {
+        "has": "والو ماريتو! شمطري انت؟ إلا تدور على شي ف المتحف أنا هون."
+      }
+    },
+    {
+      "id": "time",
+      "dynamic": "time",
+      "patterns": {
+        "has": [
+          "الوقت شنه",
+          "الوقت عندك شنهو",
+          "2lwa9t 3andk chinhou"
+        ],
+        "ar": [
+          "كم الساعة",
+          "كم الوقت"
+        ],
+        "fr": [
+          "quelle heure est il",
+          "il est quelle heure"
+        ],
+        "en": [
+          "what time is it"
+        ]
+      },
+      "responses": {
+        "has": "الوقت ذرك {HH:MM} بالتوقيت المحلي (بلا أنترنت).",
+        "ar": "الساعة الآن {HH:MM} بالتوقيت المحلي للجهاز (دون إنترنت).",
+        "fr": "Il est {HH:MM}, heure locale de l'appareil (sans Internet).",
+        "en": "It is {HH:MM}, device local time (no Internet)."
+      }
+    },
+    {
+      "id": "smart",
+      "patterns": {
+        "has": [
+          "انت ذكي ولالا",
+          "انت ذكي ولا لا",
+          "ذكي انت"
+        ]
+      },
+      "responses": {
+        "has": "شكايل انت 😉 كولي شنه تدور عليه وجربني فيسع!"
+      }
+    },
+    {
+      "id": "creators",
+      "patterns": {
+        "has": [
+          "منهو اللي عدلك",
+          "شكون عدلك",
+          "من عدلك"
+        ],
+        "fr": [
+          "qui t a cree",
+          "qui t a fait"
+        ],
+        "en": [
+          "who made you",
+          "who created you"
+        ]
+      },
+      "responses": {
+        "has": "عدلوني فريق من طلاب FST (كلية العلوم والتقنيات بنواكشوط) ف ليلة المعلوماتية 2026.",
+        "fr": "J’ai été créée par une équipe d’étudiants de la FST (Université de Nouakchott) pendant La Nuit de l’Info 2026.",
+        "en": "I was built by a team of FST students (University of Nouakchott) during La Nuit de l’Info 2026."
+      }
+    },
+    {
+      "id": "nouakchott",
+      "patterns": {
+        "has": [
+          "تعرف انواكشوط",
+          "تعرف نواكشوط"
+        ]
+      },
+      "responses": {
+        "has": "نعرفها بعد! امالها العاصمة 🇲🇷"
+      }
+    },
+    {
+      "id": "insult",
+      "patterns": {
+        "has": [
+          "انت عويليل",
+          "انت مبيدل",
+          "طير",
+          "اتفو"
+        ]
+      },
+      "responses": {
+        "has": "شعدلتلك يا خوي؟ 😄 أنا غير مساعد ذكي هون نعاونك، كولي شنه تدور عليه وانا نجاوبك فيسع."
+      }
+    },
+    {
+      "id": "identity",
+      "patterns": {
+        "has": [
+          "شكون انت",
+          "انت شنه"
+        ],
+        "fr": [
+          "qui es tu",
+          "tu es qui"
+        ],
+        "en": [
+          "who are you"
+        ]
+      },
+      "responses": {
+        "has": "أنا Mnémo، مساعدة خفيفة ف المتحف: ندورلك على المعروضات ونشرحهم لك بالحسانية والعربية والفرنسية والإنگليزية، حتى بلا ريزو.",
+        "fr": "Je suis Mnémo, le guide léger du musée : je vous aide à trouver et comprendre les pièces en hassaniya, arabe, français et anglais, même sans réseau.",
+        "en": "I am Mnémo, the museum’s lightweight guide: I help you find and understand the exhibits in Hassaniya, Arabic, French and English, even offline."
+      }
+    },
+    {
+      "id": "name",
+      "patterns": {
+        "has": [
+          "شسمك",
+          "اسمك شنه",
+          "شنه اسمك",
+          "chesmek"
+        ],
+        "fr": [
+          "comment tu t'appelles",
+          "quel est ton nom"
+        ],
+        "en": [
+          "what is your name"
+        ]
+      },
+      "responses": {
+        "has": "اسمي Mnémo، حارسة المتحف، ونخدم بلا ريزو. وانت شسمك؟",
+        "fr": "Je suis Mnémo, la conservatrice du musée. Je fonctionne sans réseau.",
+        "en": "I am Mnémo, the museum’s curator. I work without a network."
+      }
+    },
+    {
+      "id": "thanks",
+      "patterns": {
+        "has": [
+          "شكرا",
+          "شكرا ياسر",
+          "chokran"
+        ],
+        "fr": [
+          "merci",
+          "merci beaucoup"
+        ],
+        "en": [
+          "thanks",
+          "thank you"
+        ]
+      },
+      "responses": {
+        "has": "بلا جميل! إلا خصك شي آخر أنا هون.",
+        "fr": "Avec plaisir. Bonne visite !",
+        "en": "You are welcome. Enjoy the visit!"
+      }
+    },
+    {
+      "id": "bye",
+      "patterns": {
+        "has": [
+          "مع السلامة",
+          "بسلامة",
+          "me3a selame"
+        ]
+      },
+      "responses": {
+        "has": "مع السلامة، الله يحفظك!"
+      }
+    },
+    {
+      "id": "morning",
+      "patterns": {
+        "has": [
+          "صباح الخير",
+          "sbah elkheir"
+        ]
+      },
+      "responses": {
+        "has": "صباح النور! اشحالك؟ كولي شنه نعاونك بيه."
+      }
+    },
+    {
+      "id": "evening",
+      "patterns": {
+        "has": [
+          "مساء الخير",
+          "mesa elkheir"
+        ]
+      },
+      "responses": {
+        "has": "مساء النور! اشحالك؟ كولي شنه نعاونك بيه."
+      }
+    },
+    {
+      "id": "salam",
+      "patterns": {
+        "has": [
+          "السلام عليكم",
+          "salam alikoum"
+        ],
+        "fr": [
+          "bonjour",
+          "salut",
+          "bonsoir"
+        ],
+        "en": [
+          "hello",
+          "good morning"
+        ],
+        "ar": [
+          "مرحبا",
+          "اهلا"
+        ]
+      },
+      "responses": {
+        "has": "وعليكم السلام! اشحالك؟",
+        "fr": "Bonjour ! Que voulez-vous découvrir dans le musée ?",
+        "en": "Hello! What would you like to discover in the museum?",
+        "ar": "مرحبا! ماذا تريد أن تكتشف في المتحف؟"
+      }
+    },
+    {
+      "id": "plan",
+      "patterns": {
+        "has": [
+          "اش هامك اتعدل",
+          "شنه لاهي تعدل",
+          "شتعدل"
+        ]
+      },
+      "responses": {
+        "has": "هامني نعاونك تزور المتحف! كولي شنه تدور عليه."
+      }
+    },
+    {
+      "id": "dumb",
+      "patterns": {
+        "has": [
+          "لا تجنن راصك",
+          "la tjenen rassak"
+        ]
+      },
+      "responses": {
+        "has": "ماني متجنن 😄 كولي سؤالك بكلام آخر ونحاول نعاونك."
+      }
+    },
+    {
+      "id": "help-me",
+      "patterns": {
+        "has": [
+          "عاوني",
+          "عاونني",
+          "نبغيك تعاوني"
+        ],
+        "fr": [
+          "aide moi",
+          "aidez moi"
+        ],
+        "en": [
+          "help me"
+        ],
+        "ar": [
+          "ساعدني"
+        ]
+      },
+      "responses": {
+        "has": "مرحبا! سولني على معروض، ولا القاعات، ولا الزيارات، ولا اكتب «ترجم:» للترجمة.",
+        "fr": "Avec plaisir. Demandez-moi une pièce, les salles, les visites guidées, ou écrivez « traduis : » pour une traduction.",
+        "en": "Sure. Ask about an exhibit, the rooms or the guided tours, or write “translate:” for a translation.",
+        "ar": "بكل سرور. اسألني عن معروض أو القاعات أو الزيارات، أو اكتب «ترجم:» للترجمة."
+      }
+    }
+  ],
+  "refusal": {
+    "has": "اسمحلي، هاذي ما عندي عليها معلومة ف المتحف. سولني على معروض ولا قاعة ولا زيارة.",
+    "ar": "عذرا، لا توجد هذه المعلومة في المتحف. اسألني عن معروض أو قاعة أو زيارة.",
+    "fr": "Désolé, je n’ai pas cette information dans le musée. Je préfère ne rien inventer : essayez une pièce, une salle ou une visite.",
+    "en": "Sorry, the museum records do not cover this, and I would rather not make something up. Try an exhibit, a room or a tour."
+  },
+  "synonyms": {
+    "question": {
+      "quoi": [
+        "شنه",
+        "شنو",
+        "شنهو",
+        "اش"
+      ],
+      "qui": [
+        "منهو",
+        "شكون"
+      ],
+      "ou": [
+        "وين",
+        "فين",
+        "منين"
+      ],
+      "quand": [
+        "اينت",
+        "ايمت",
+        "امتى"
+      ],
+      "pourquoi": [
+        "لواه",
+        "علاش"
+      ],
+      "comment": [
+        "كيف",
+        "كيفاش"
+      ]
+    },
+    "request": [
+      "كولي",
+      "گولي",
+      "اندور",
+      "ندور",
+      "نبغي",
+      "دورلي",
+      "شوفلي",
+      "شرحلي",
+      "فهمني",
+      "اعطيني",
+      "عاونّي",
+      "حگل",
+      "يعدل",
+      "اتگد",
+      "نگد"
+    ],
+    "context": [
+      "ذرك",
+      "ظرك",
+      "8erk",
+      "هون",
+      "فم",
+      "ما فم",
+      "ياسر",
+      "فيسع",
+      "زين",
+      "مضبوط",
+      "شين",
+      "الريزو",
+      "الكونيكسيون",
+      "النت"
+    ],
+    "expansions": {
+      "ذرك": [
+        "الان",
+        "maintenant",
+        "now"
+      ],
+      "ظرك": [
+        "الان",
+        "maintenant",
+        "now"
+      ],
+      "8erk": [
+        "الان",
+        "maintenant",
+        "now"
+      ],
+      "هون": [
+        "هنا",
+        "ici",
+        "here"
+      ],
+      "ياسر": [
+        "كثير",
+        "beaucoup"
+      ],
+      "فيسع": [
+        "بسرعه",
+        "vite",
+        "fast"
+      ],
+      "زين": [
+        "جيد",
+        "bien",
+        "good"
+      ],
+      "مضبوط": [
+        "صحيح",
+        "correct"
+      ],
+      "شين": [
+        "سيء",
+        "mauvais",
+        "bad"
+      ],
+      "الريزو": [
+        "انترنت",
+        "شبكه",
+        "internet",
+        "reseau",
+        "network"
+      ],
+      "الكونيكسيون": [
+        "انترنت",
+        "اتصال",
+        "internet",
+        "connexion",
+        "network"
+      ],
+      "النت": [
+        "انترنت",
+        "internet",
+        "reseau"
+      ],
+      "بلا": [
+        "بدون",
+        "دون",
+        "sans",
+        "without"
+      ]
+    }
+  },
+  "commands": {
+    "simplify": [
+      "شرحلي",
+      "فهمني",
+      "اشرح",
+      "بسط",
+      "لخص",
+      "explique",
+      "expliquer",
+      "resume",
+      "resumer",
+      "simplifie",
+      "simplifier",
+      "explain",
+      "summarize",
+      "summarise",
+      "simplify"
+    ],
+    "translate": [
+      "ترجم",
+      "ترجملي",
+      "traduis",
+      "traduire",
+      "traduction",
+      "translate",
+      "translation",
+      "tr"
+    ]
+  },
+  "topicsFallback": [
+    "musee",
+    "pieces",
+    "visites"
+  ],
+  "suggestions": {
+    "has": [
+      "اشحالك",
+      "شنه هو المتحف",
+      "گولي على التلسكوب",
+      "وين القاعات",
+      "ترجم: انا في الدار"
+    ],
+    "ar": [
+      "ما هي المعروضات؟",
+      "حدثني عن تلسكوب جيمس ويب",
+      "كيف أستعمل المتحف دون إنترنت؟",
+      "هل اندماج ITER حقيقي؟"
+    ],
+    "fr": [
+      "Quelles sont les pièces ?",
+      "Parle-moi du télescope James Webb",
+      "Comment visiter hors ligne ?",
+      "La fusion ITER, c’est vrai ?"
+    ],
+    "en": [
+      "What are the exhibits?",
+      "Tell me about the James Webb telescope",
+      "Does the museum work offline?",
+      "Is the ITER fusion real?"
+    ]
+  },
+  "ui": {
+    "has": {
+      "langName": "حسانية",
+      "title": "سول Mnémo",
+      "subtitle": "دليل المتحف · على تلفونك",
+      "open": "حل المساعد",
+      "close": "سكر",
+      "placeholder": "كولي شنه تدور ف المتحف…",
+      "send": "صيفط",
+      "micStart": "تكلم",
+      "micStop": "وقف التسجيل",
+      "micOffline": "الميكرو يحتاج الريزو، اكتب سؤالك",
+      "micUnsupported": "المتصفح ما يدعم الميكرو",
+      "speak": "اسمع الجواب",
+      "speakUnavailable": "ما فم صوت عربي في الجهاز",
+      "copy": "انسخ",
+      "copied": "تنسخ",
+      "eco": "ألترا-إيكو",
+      "fontDown": "صغر الخط",
+      "fontUp": "كبر الخط",
+      "telemetry": "القياسات",
+      "clear": "امسح",
+      "cleared": "تمسح السجل والبيانات.",
+      "online": "متصل",
+      "offline": "بلا ريزو",
+      "offlineNotice": "انت ذرك بلا ريزو. ما تشغل بالك: المساعد يخدم كامل على جهازك.",
+      "layer_intent": "جواب جاهز",
+      "layer_rag": "معلومات المتحف",
+      "layer_corpus": "مدونة d1.csv",
+      "layer_refusal": "اعتذار",
+      "confidence": "الثقة",
+      "sources": "المصدر",
+      "closest": "أقرب المواضيع:",
+      "translation": "أقرب جملة في المدونة",
+      "similarity": "التشابه",
+      "corpusLoading": "نحمل المدونة…",
+      "corpusEco": "الترجمة موقوفة في وضع ألترا-إيكو.",
+      "corpusFailed": "المدونة ماهي محفوظة على الجهاز، شغل الريزو مرة وحدة.",
+      "welcome": "مرحبا! سولني على المتحف.",
+      "back": "ارجع للمحادثة",
+      "section": "الصفحة",
+      "simplified": "باختصار:",
+      "langLabel": "اللغة",
+      "unknownMemory": "ماهو متوفر في هاذ المتصفح",
+      "tm_last": "آخر جواب",
+      "tm_avg": "المتوسط",
+      "tm_layer": "الطبقة",
+      "tm_network": "الشبكة (آخر طلب)",
+      "tm_assets": "ملفات المساعد",
+      "tm_corpus": "المدونة",
+      "tm_memory": "ذاكرة JS",
+      "tm_cloud": "طلب سحابي مقابل",
+      "tm_estimated": "قيمة تقديرية",
+      "tm_notLoaded": "ماهي محملة",
+      "tm_rows": "جملة",
+      "tm_index": "فهرس",
+      "tm_requests": "طلب",
+      "tm_answers": "جواب",
+      "tm_measured": "قيم مقاسة على هاذ الجهاز",
+      "clearConfirm": "تمسح السجل والتفضيلات والمدونة المخزنة؟",
+      "listening": "نسمع…",
+      "micError": "الميكرو ما خدم، اكتب سؤالك",
+      "onbTitle": "مرحبا بيك 👋",
+      "onbLead": "أنا دليل خفيف يخدم على جهازك، حتى بلا ريزو. جرب:",
+      "onbL1": "نوايا حسانية",
+      "onbL2": "دور ف المتحف",
+      "onbL3": "ترجمة d1.csv",
+      "shortcuts": "Ctrl K يحل · Échap يسكر · Entrée يصيفط",
+      "thinking": "نفكر…",
+      "clearArm": "اضغط مرة أخرى للتأكيد",
+      "copyFailed": "النسخ ما خدم",
+      "resultsFor": "جواب",
+      "demo": "جرّب العرض",
+      "demoRunning": "العرض يمشي: 5 أسئلة",
+      "tm_saved": "اللي وفّرنا من الريزو",
+      "act_fiche": "حل المعروض",
+      "act_tour": "ابدا الزيارة",
+      "act_go": "وديني ليه",
+      "ext": "المراجع (تحتاج الريزو)",
+      "caution": "للانتباه",
+      "fiction": "خيال 2046"
+    },
+    "ar": {
+      "langName": "العربية",
+      "title": "اسأل Mnémo",
+      "subtitle": "دليل المتحف · على جهازك",
+      "open": "افتح المساعد",
+      "close": "إغلاق",
+      "placeholder": "اسأل عن المتحف…",
+      "send": "إرسال",
+      "micStart": "تحدث",
+      "micStop": "إيقاف التسجيل",
+      "micOffline": "الميكروفون يحتاج إلى الإنترنت، اكتب سؤالك",
+      "micUnsupported": "المتصفح لا يدعم الميكروفون",
+      "speak": "استمع إلى الجواب",
+      "speakUnavailable": "لا يوجد صوت عربي في الجهاز",
+      "copy": "نسخ",
+      "copied": "تم النسخ",
+      "eco": "ألترا-إيكو",
+      "fontDown": "تصغير الخط",
+      "fontUp": "تكبير الخط",
+      "telemetry": "القياسات",
+      "clear": "مسح",
+      "cleared": "تم مسح السجل والبيانات.",
+      "online": "متصل",
+      "offline": "غير متصل",
+      "offlineNotice": "أنت الآن دون إنترنت. لا تقلق: المساعد يعمل بالكامل على جهازك.",
+      "layer_intent": "جواب جاهز",
+      "layer_rag": "معلومات المتحف",
+      "layer_corpus": "مدونة d1.csv",
+      "layer_refusal": "اعتذار",
+      "confidence": "الثقة",
+      "sources": "المصدر",
+      "closest": "أقرب المواضيع:",
+      "translation": "أقرب جملة في المدونة",
+      "similarity": "التشابه",
+      "corpusLoading": "جار تحميل المدونة…",
+      "corpusEco": "الترجمة متوقفة في وضع ألترا-إيكو.",
+      "corpusFailed": "المدونة غير محفوظة على الجهاز، اتصل بالإنترنت مرة واحدة.",
+      "welcome": "مرحبا! اسألني عن المتحف.",
+      "back": "العودة إلى المحادثة",
+      "section": "الصفحة",
+      "simplified": "باختصار:",
+      "langLabel": "اللغة",
+      "unknownMemory": "غير متوفر في هذا المتصفح",
+      "tm_last": "آخر جواب",
+      "tm_avg": "المتوسط",
+      "tm_layer": "الطبقة",
+      "tm_network": "الشبكة (آخر طلب)",
+      "tm_assets": "ملفات المساعد",
+      "tm_corpus": "المدونة",
+      "tm_memory": "ذاكرة JS",
+      "tm_cloud": "طلب سحابي مقابل",
+      "tm_estimated": "قيمة تقديرية",
+      "tm_notLoaded": "غير محملة",
+      "tm_rows": "جملة",
+      "tm_index": "فهرس",
+      "tm_requests": "طلب",
+      "tm_answers": "جواب",
+      "tm_measured": "قيم مقاسة على هذا الجهاز",
+      "clearConfirm": "مسح السجل والتفضيلات والمدونة المخزنة؟",
+      "listening": "جار الاستماع…",
+      "micError": "تعذر تشغيل الميكروفون، اكتب سؤالك",
+      "onbTitle": "أهلا بك 👋",
+      "onbLead": "أنا دليل خفيف يعمل على جهازك، حتى دون إنترنت. جرّب:",
+      "onbL1": "نوايا حسانية",
+      "onbL2": "بحث في المتحف",
+      "onbL3": "ترجمة d1.csv",
+      "shortcuts": "Ctrl K للفتح · Échap للإغلاق · Entrée للإرسال",
+      "thinking": "جار التفكير…",
+      "clearArm": "اضغط مرة أخرى للتأكيد",
+      "copyFailed": "تعذر النسخ",
+      "resultsFor": "جواب",
+      "demo": "تشغيل العرض",
+      "demoRunning": "العرض جارٍ: 5 أسئلة",
+      "tm_saved": "البيانات الموفَّرة",
+      "act_fiche": "افتح بطاقة المعروض",
+      "act_tour": "ابدأ الزيارة",
+      "act_go": "خذني إليه",
+      "ext": "المراجع (تحتاج الإنترنت)",
+      "caution": "تنبيه",
+      "fiction": "خيال 2046"
+    },
+    "fr": {
+      "langName": "Français",
+      "title": "Demander à Mnémo",
+      "subtitle": "Guide du musée · sur votre appareil",
+      "open": "Ouvrir l'assistant",
+      "close": "Fermer",
+      "placeholder": "Votre question sur le musée…",
+      "send": "Envoyer",
+      "micStart": "Parler",
+      "micStop": "Arrêter l'écoute",
+      "micOffline": "Le micro a besoin d'Internet : écrivez votre question",
+      "micUnsupported": "Ce navigateur ne gère pas le micro",
+      "speak": "Écouter la réponse",
+      "speakUnavailable": "Aucune voix disponible pour cette langue",
+      "copy": "Copier",
+      "copied": "Copié",
+      "eco": "Ultra-Éco",
+      "fontDown": "Réduire le texte",
+      "fontUp": "Agrandir le texte",
+      "telemetry": "Télémétrie",
+      "clear": "Effacer",
+      "cleared": "Historique et données effacés.",
+      "online": "En ligne",
+      "offline": "Hors ligne",
+      "offlineNotice": "Vous êtes hors ligne. Pas d'inquiétude : l'assistant fonctionne entièrement sur votre appareil.",
+      "layer_intent": "Réponse préparée",
+      "layer_rag": "Fiches du musée",
+      "layer_corpus": "Corpus d1.csv",
+      "layer_refusal": "Refus honnête",
+      "confidence": "Confiance",
+      "sources": "Source",
+      "closest": "Sujets les plus proches :",
+      "translation": "Phrase la plus proche du corpus",
+      "similarity": "Similarité",
+      "corpusLoading": "Chargement du corpus…",
+      "corpusEco": "La traduction est coupée en mode Ultra-Éco.",
+      "corpusFailed": "Le corpus n'est pas encore sur l'appareil : connectez-vous une fois.",
+      "welcome": "Bonjour ! Interrogez-moi sur le musée.",
+      "back": "Retour à la conversation",
+      "section": "Section",
+      "simplified": "En bref :",
+      "langLabel": "Langue",
+      "unknownMemory": "non fourni par ce navigateur",
+      "tm_last": "Dernière réponse",
+      "tm_avg": "Moyenne",
+      "tm_layer": "Couche",
+      "tm_network": "Réseau (dernière requête)",
+      "tm_assets": "Fichiers de l'assistant",
+      "tm_corpus": "Corpus",
+      "tm_memory": "Mémoire JS",
+      "tm_cloud": "Requête cloud équivalente",
+      "tm_estimated": "valeur estimée",
+      "tm_notLoaded": "non chargé",
+      "tm_rows": "phrases",
+      "tm_index": "index",
+      "tm_requests": "requête(s)",
+      "tm_answers": "réponse(s)",
+      "tm_measured": "Valeurs mesurées sur cet appareil",
+      "clearConfirm": "Effacer l'historique, les préférences et le corpus en cache ?",
+      "listening": "Écoute…",
+      "micError": "Le micro a échoué : écrivez votre question",
+      "onbTitle": "Bienvenue 👋",
+      "onbLead": "Je suis un guide léger qui tourne sur votre appareil, même sans réseau. Essayez :",
+      "onbL1": "Intents hassaniya",
+      "onbL2": "Recherche dans le musée",
+      "onbL3": "Traduction d1.csv",
+      "shortcuts": "Ctrl K ouvrir · Échap fermer · Entrée envoyer",
+      "thinking": "Réflexion…",
+      "clearArm": "Cliquez encore pour confirmer",
+      "copyFailed": "Copie impossible",
+      "resultsFor": "Réponse",
+      "demo": "Lancer la démo",
+      "demoRunning": "Démo en cours : 5 questions",
+      "tm_saved": "Réseau économisé",
+      "act_fiche": "Ouvrir le cartel",
+      "act_tour": "Commencer la visite",
+      "act_go": "M’y conduire",
+      "ext": "Références (réseau requis)",
+      "caution": "Limite des sources",
+      "fiction": "Fiction 2046"
+    },
+    "en": {
+      "langName": "English",
+      "title": "Ask Mnémo",
+      "subtitle": "Museum guide · on your device",
+      "open": "Open the assistant",
+      "close": "Close",
+      "placeholder": "Ask about the museum…",
+      "send": "Send",
+      "micStart": "Speak",
+      "micStop": "Stop listening",
+      "micOffline": "The microphone needs Internet: type your question",
+      "micUnsupported": "This browser does not support the microphone",
+      "speak": "Listen to the answer",
+      "speakUnavailable": "No voice available for this language",
+      "copy": "Copy",
+      "copied": "Copied",
+      "eco": "Ultra-Eco",
+      "fontDown": "Smaller text",
+      "fontUp": "Larger text",
+      "telemetry": "Telemetry",
+      "clear": "Clear",
+      "cleared": "History and data cleared.",
+      "online": "Online",
+      "offline": "Offline",
+      "offlineNotice": "You are offline. No worries: the assistant runs entirely on your device.",
+      "layer_intent": "Prepared answer",
+      "layer_rag": "Museum records",
+      "layer_corpus": "d1.csv corpus",
+      "layer_refusal": "Honest refusal",
+      "confidence": "Confidence",
+      "sources": "Source",
+      "closest": "Closest topics:",
+      "translation": "Closest sentence in the corpus",
+      "similarity": "Similarity",
+      "corpusLoading": "Loading the corpus…",
+      "corpusEco": "Translation is off in Ultra-Eco mode.",
+      "corpusFailed": "The corpus is not on this device yet: go online once.",
+      "welcome": "Hello! Ask me about the museum.",
+      "back": "Back to the conversation",
+      "section": "Section",
+      "simplified": "In short:",
+      "langLabel": "Language",
+      "unknownMemory": "not provided by this browser",
+      "tm_last": "Last answer",
+      "tm_avg": "Average",
+      "tm_layer": "Layer",
+      "tm_network": "Network (last request)",
+      "tm_assets": "Assistant files",
+      "tm_corpus": "Corpus",
+      "tm_memory": "JS memory",
+      "tm_cloud": "Equivalent cloud request",
+      "tm_estimated": "estimated value",
+      "tm_notLoaded": "not loaded",
+      "tm_rows": "sentences",
+      "tm_index": "index",
+      "tm_requests": "request(s)",
+      "tm_answers": "answer(s)",
+      "tm_measured": "Values measured on this device",
+      "clearConfirm": "Clear history, preferences and the cached corpus?",
+      "listening": "Listening…",
+      "micError": "Microphone failed: type your question",
+      "onbTitle": "Welcome 👋",
+      "onbLead": "I am a lightweight guide running on your device, even offline. Try:",
+      "onbL1": "Hassaniya intents",
+      "onbL2": "Museum search",
+      "onbL3": "d1.csv translation",
+      "shortcuts": "Ctrl K open · Esc close · Enter send",
+      "thinking": "Thinking…",
+      "clearArm": "Click again to confirm",
+      "copyFailed": "Copy failed",
+      "resultsFor": "Answer",
+      "demo": "Run the demo",
+      "demoRunning": "Demo running: 5 questions",
+      "tm_saved": "Network saved",
+      "act_fiche": "Open the label",
+      "act_tour": "Start the tour",
+      "act_go": "Take me there",
+      "ext": "References (need network)",
+      "caution": "Source limit",
+      "fiction": "2046 fiction"
+    }
+  },
+  "demo": {
+    "has": [
+      "اشحالك",
+      "گولي على التلسكوب",
+      "وين القاعات",
+      "ترجم: انا في الدار",
+      "ثمن البترول ف طوكيو"
+    ],
+    "ar": [
+      "مرحبا",
+      "حدثني عن تلسكوب جيمس ويب",
+      "هل اندماج ITER حقيقي؟",
+      "ترجم: انا في الدار",
+      "ثمن البترول في طوكيو"
+    ],
+    "fr": [
+      "Bonjour",
+      "Parle-moi du télescope James Webb",
+      "La fusion ITER, c’est vrai ?",
+      "traduis : I am at home",
+      "Prix du pétrole à Tokyo"
+    ],
+    "en": [
+      "Hello",
+      "Tell me about the James Webb telescope",
+      "Is the ITER fusion real?",
+      "translate: I am at home",
+      "Oil price in Tokyo"
+    ]
+  },
+  "chatUnknown": {
+    "has": "سمعتك، غير ما عندي جواب على هاذي. سولني على معروض، ولا القاعات، ولا الزيارات."
+  },
+  "hassaniyaMarkers": [
+    "شنه",
+    "شنو",
+    "شنهو",
+    "اش",
+    "منهو",
+    "شكون",
+    "وين",
+    "منين",
+    "ذرك",
+    "ظرك",
+    "هون",
+    "فم",
+    "ياسر",
+    "فيسع",
+    "لاهي",
+    "نبغي",
+    "تبغي",
+    "نگد",
+    "اتگد",
+    "ماني",
+    "ماهو",
+    "هاذي",
+    "راصك",
+    "chinhou",
+    "vem",
+    "yaser",
+    "lahi",
+    "mneyn"
+  ],
+  "autoTranslate": false,
+  "mic": false
+}
